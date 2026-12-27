@@ -176,7 +176,7 @@ jobs:
           go-version-file: go.mod
 
       - name: Run Linting
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: ${{ inputs.golangci-lint-version }}
 
